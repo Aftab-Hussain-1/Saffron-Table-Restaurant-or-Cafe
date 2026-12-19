@@ -149,11 +149,8 @@ git push -u origin main
  
 Live site: https://saffron-table-cafe.vercel.app/
  
-Add your screenshots here before submitting:
+Open the link and check this.
  
-| Desktop (Light) | Desktop (Dark) | Mobile |
-|---|---|---|
-| `screenshots/desktop-light.png` | `screenshots/desktop-dark.png` | `screenshots/mobile.png` |
  
 ---
  
