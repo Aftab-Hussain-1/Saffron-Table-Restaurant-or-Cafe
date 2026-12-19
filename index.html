@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Table | Modern Desi Kitchen</title>
+<meta name="description" content="Saffron Table - authentic Pakistani dishes with a modern twist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="loader" id="loader"><span>🍛</span><p>Saffron Table</p></div>
+
+<header id="header">
+  <nav class="container nav">
+    <a href="#home" class="logo">Saffron<b>Table</b></a>
+    <ul id="menu" class="links">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#menu-sec">Menu</a></li>
+      <li><a href="#why">Why Us</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="actions">
+      <button id="theme" class="icon-btn" aria-label="Toggle dark mode"><span class="sun">☀️</span><span class="moon">🌙</span></button>
+      <button id="burger" class="icon-btn burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="tag">Est. 2015 · Multan</span>
+      <h1>Taste the <em>soul</em> of every spice.</h1>
+      <p>Slow-cooked biryani, charcoal-grilled kebabs and warm naan, made fresh every day with recipes passed down for generations.</p>
+      <div class="btns"><a href="#menu-sec" class="btn">Explore Menu</a><a href="#contact" class="btn ghost">Book a Table</a></div>
+      <div class="stats"><div><b data-n="12">0</b>K+<small>Happy guests</small></div><div><b data-n="40">0</b>+<small>Signature dishes</small></div><div><b data-n="9">0</b><small>Years of taste</small></div></div>
+    </div>
+    <div class="hero-img ph" data-e="🍲"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="Saffron Table restaurant interior" onerror="this.remove()"><div class="float f1">⭐ 4.9 rating</div><div class="float f2">🔥 Fresh from the tandoor</div></div>
+  </div>
+</section>
+
+<div class="marquee"><div class="mtrack"><span>Biryani</span><i>✦</i><span>Karahi</span><i>✦</i><span>Seekh Kebab</span><i>✦</i><span>Nihari</span><i>✦</i><span>Tikka</span><i>✦</i><span>Naan</span><i>✦</i><span>Falooda</span><i>✦</i><span>Chai</span><i>✦</i><span>Kheer</span><i>✦</i><span>Lassi</span><i>✦</i><span>Biryani</span><i>✦</i><span>Karahi</span><i>✦</i><span>Seekh Kebab</span><i>✦</i><span>Nihari</span><i>✦</i><span>Tikka</span><i>✦</i><span>Naan</span><i>✦</i><span>Falooda</span><i>✦</i><span>Chai</span><i>✦</i><span>Kheer</span><i>✦</i><span>Lassi</span><i>✦</i></div></div>
+
+<section id="about" class="container split reveal">
+  <div class="about-imgs"><div class="ph" data-e="👨‍🍳"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="Chef cooking" loading="lazy" onerror="this.remove()"></div><div class="ph" data-e="🌶️"><img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=700&q=70" alt="Colourful spices" loading="lazy" onerror="this.remove()"></div></div>
+  <div>
+    <span class="tag">Our Story</span><h2>Where tradition meets the table</h2>
+    <p>Saffron Table is a family kitchen that grew into a loved neighbourhood restaurant. We cook with hand-ground spices, farm-fresh produce and patience, because great food cannot be rushed.</p>
+    <p><b>Our mission:</b> to bring people together over honest, flavourful food that feels like home.</p>
+  </div>
+</section>
+
+<section id="menu-sec" class="alt"><div class="container">
+  <div class="head reveal"><span class="tag">Our Menu</span><h2>Signature dishes</h2><p>Crafted daily, served hot.</p></div>
+  <div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="main">Mains</button><button data-f="bbq">BBQ</button><button data-f="start">Starters</button><button data-f="sweet">Sweets</button><button data-f="drink">Drinks</button></div>
+  <div class="grid cards" id="cards">
+    <article class="card tilt" data-cat="main"><div class="ph" data-e="🍛"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=700&q=70" alt="Chicken Biryani" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Chicken Biryani <em>Rs 650</em></h3><p>Fragrant basmati layered with tender chicken, saffron and fried onions.</p></div></article>
+    <article class="card tilt" data-cat="main"><div class="ph" data-e="🍲"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=700&q=70" alt="Chicken Karahi" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Chicken Karahi <em>Rs 1,450</em></h3><p>Wok-cooked with tomatoes, green chilli, ginger and a touch of butter.</p></div></article>
+    <article class="card tilt" data-cat="bbq"><div class="ph" data-e="🍢"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=70" alt="Seekh Kebab" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Seekh Kebab <em>Rs 850</em></h3><p>Juicy minced beef skewers grilled over charcoal with mint chutney.</p></div></article>
+    <article class="card tilt" data-cat="main"><div class="ph" data-e="🫓"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=70" alt="Garlic Naan" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Garlic Naan <em>Rs 120</em></h3><p>Soft, blistered tandoori bread brushed with garlic butter.</p></div></article>
+    <article class="card tilt" data-cat="sweet"><div class="ph" data-e="🍮"><img src="https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?auto=format&fit=crop&w=700&q=70" alt="Gulab Jamun" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Gulab Jamun <em>Rs 350</em></h3><p>Warm milk dumplings soaked in cardamom and rose syrup.</p></div></article>
+    <article class="card tilt" data-cat="drink"><div class="ph" data-e="☕"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=70" alt="Masala Chai" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Masala Chai <em>Rs 180</em></h3><p>Slow-brewed tea with milk, ginger and freshly crushed spices.</p></div></article>
+    <article class="card tilt" data-cat="main"><div class="ph" data-e="🥘"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=70" alt="Beef Nihari" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Beef Nihari <em>Rs 1,100</em></h3><p>Overnight slow-cooked shank in a rich, spiced gravy with fresh ginger.</p></div></article>
+    <article class="card tilt" data-cat="bbq"><div class="ph" data-e="🍗"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=70" alt="Chicken Tikka" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Chicken Tikka <em>Rs 750</em></h3><p>Yogurt-marinated chicken charred in the tandoor, smoky and juicy.</p></div></article>
+    <article class="card tilt" data-cat="bbq"><div class="ph" data-e="🥩"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=70" alt="Chapli Kebab" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Chapli Kebab <em>Rs 700</em></h3><p>Peshawari-style spiced patties, crisp outside and tender inside.</p></div></article>
+    <article class="card tilt" data-cat="main"><div class="ph" data-e="🍚"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=70" alt="Mutton Pulao" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Mutton Pulao <em>Rs 900</em></h3><p>Light, aromatic rice cooked in mutton broth with whole spices.</p></div></article>
+    <article class="card tilt" data-cat="start"><div class="ph" data-e="🥟"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=70" alt="Samosa Chaat" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Samosa Chaat <em>Rs 320</em></h3><p>Crispy samosas topped with chickpeas, yogurt and tamarind chutney.</p></div></article>
+    <article class="card tilt" data-cat="sweet"><div class="ph" data-e="🥣"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=70" alt="Kheer" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Kheer <em>Rs 300</em></h3><p>Creamy rice pudding with cardamom, pistachios and almonds.</p></div></article>
+    <article class="card tilt" data-cat="drink"><div class="ph" data-e="🥭"><img src="https://images.unsplash.com/photo-1527685609591-44b0aef2400b?auto=format&fit=crop&w=700&q=70" alt="Mango Lassi" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Mango Lassi <em>Rs 280</em></h3><p>Thick, chilled yogurt shake blended with ripe sweet mangoes.</p></div></article>
+    <article class="card tilt" data-cat="sweet"><div class="ph" data-e="🍧"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=70" alt="Royal Falooda" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Royal Falooda <em>Rs 450</em></h3><p>Rose milk, vermicelli, basil seeds and ice cream in a tall glass.</p></div></article>
+    <article class="card tilt" data-cat="main"><div class="ph" data-e="🥣"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=70" alt="Chicken Haleem" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Chicken Haleem <em>Rs 480</em></h3><p>Wheat, lentils and shredded meat slow-cooked into a rich, hearty bowl.</p></div></article>
+    <article class="card tilt" data-cat="bbq"><div class="ph" data-e="🍡"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=700&q=70" alt="Malai Boti" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Malai Boti <em>Rs 800</em></h3><p>Creamy, melt-in-mouth chicken cubes grilled to a soft golden finish.</p></div></article>
+    <article class="card tilt" data-cat="bbq"><div class="ph" data-e="🍖"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=700&q=70" alt="Reshmi Kebab" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Reshmi Kebab <em>Rs 780</em></h3><p>Silky minced chicken kebabs with cream, cashew and gentle spices.</p></div></article>
+    <article class="card tilt" data-cat="start"><div class="ph" data-e="🧆"><img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=700&q=70" alt="Chicken Pakora" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Chicken Pakora <em>Rs 380</em></h3><p>Crunchy gram-flour fritters with juicy chicken and green chutney.</p></div></article>
+    <article class="card tilt" data-cat="start"><div class="ph" data-e="🥗"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=70" alt="Dahi Bhallay" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Dahi Bhallay <em>Rs 300</em></h3><p>Soft lentil dumplings in chilled yogurt with tangy tamarind sauce.</p></div></article>
+    <article class="card tilt" data-cat="sweet"><div class="ph" data-e="🥕"><img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=70" alt="Gajar Halwa" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Gajar Halwa <em>Rs 320</em></h3><p>Slow-cooked carrot dessert with khoya, ghee and crunchy nuts.</p></div></article>
+    <article class="card tilt" data-cat="sweet"><div class="ph" data-e="🍨"><img src="https://images.unsplash.com/photo-1633383718081-22ac93e3db65?auto=format&fit=crop&w=700&q=70" alt="Ras Malai" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Ras Malai <em>Rs 380</em></h3><p>Soft cheese discs floating in chilled saffron-cardamom milk.</p></div></article>
+    <article class="card tilt" data-cat="drink"><div class="ph" data-e="🍋"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=70" alt="Fresh Lime Soda" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Fresh Lime Soda <em>Rs 220</em></h3><p>Sparkling, zesty and refreshing, sweet or salted just as you like.</p></div></article>
+    <article class="card tilt" data-cat="drink"><div class="ph" data-e="🫖"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=70" alt="Kashmiri Chai" loading="lazy" onerror="this.remove()"></div><div class="body"><h3>Kashmiri Chai <em>Rs 250</em></h3><p>Pink tea with almonds, pistachios and a hint of cardamom.</p></div></article>
+  </div>
+</div></section>
+
+<section id="why" class="container">
+  <div class="head reveal"><span class="tag">Why Choose Us</span><h2>More than just a meal</h2></div>
+  <div class="grid three">
+    <div class="why reveal"><span>🌿</span><h3>Fresh ingredients</h3><p>Local produce and halal meat delivered every morning.</p></div>
+    <div class="why reveal"><span>👨‍🍳</span><h3>Master chefs</h3><p>Chefs with decades of experience in traditional cooking.</p></div>
+    <div class="why reveal"><span>🚀</span><h3>Fast and friendly</h3><p>Warm service, quick delivery and a cosy family atmosphere.</p></div>
+  </div>
+</section>
+
+<section id="reviews" class="alt"><div class="container">
+  <div class="head reveal"><span class="tag">Testimonials</span><h2>Loved by our guests</h2></div>
+  <div class="slider reveal">
+    <div class="track" id="track">
+      <blockquote><p>"The best biryani in town. The aroma alone takes me back to my grandmother's kitchen."</p><cite>Ayesha Khan</cite></blockquote>
+      <blockquote><p>"Perfect for family dinners. Karahi was spicy, juicy and served piping hot."</p><cite>Hamza Ali</cite></blockquote>
+      <blockquote><p>"Beautiful ambience, polite staff and the gulab jamun is out of this world!"</p><cite>Sana Malik</cite></blockquote>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</div></section>
+
+<section class="container faq reveal">
+  <div class="head"><span class="tag">FAQ</span><h2>Good to know</h2></div>
+  <details><summary>Do you offer home delivery?</summary><p>Yes, we deliver within 10 km. Call or message us to order.</p></details>
+  <details><summary>Is the food halal?</summary><p>Absolutely, all of our meat is 100% halal.</p></details>
+  <details><summary>Can I reserve a table?</summary><p>Yes, use the form below or call us for same-day bookings.</p></details>
+</section>
+
+<section id="contact" class="alt"><div class="container split">
+  <div class="reveal"><span class="tag">Contact</span><h2>Reserve your table</h2>
+    <ul class="info"><li>📍 Cantt Road, Multan, Punjab</li><li>📞 +92 300 1234567</li><li>✉️ hello@saffrontable.pk</li><li>🕒 Daily 12 PM – 12 AM</li></ul>
+    <div class="map"><iframe title="Saffron Table location" src="https://maps.google.com/maps?q=Cantt%20Road%20Multan%20Pakistan&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="dir" href="https://www.google.com/maps/search/?api=1&query=Cantt+Road+Multan" target="_blank" rel="noopener">Directions ↗</a></div>
+    </div>
+  <form id="form" class="reveal" novalidate>
+    <label>Name<input name="name" type="text" placeholder="Your name"><small></small></label>
+    <label>Email<input name="email" type="email" placeholder="you@example.com"><small></small></label>
+    <label>Message<textarea name="message" rows="4" placeholder="Date, time, number of guests..."></textarea><small></small></label>
+    <button class="btn" type="submit">Send Message</button><p class="ok" id="ok"></p>
+  </form>
+</div></section>
+
+<footer><div class="container foot">
+  <a href="#home" class="logo">Saffron<b>Table</b></a>
+  <div class="flinks"><a href="#about">About</a><a href="#menu-sec">Menu</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div>
+  <div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">in</a><a href="#" aria-label="Twitter">x</a></div>
+  <p>© 2026 Saffron Table. All rights reserved.</p>
+</div></footer>
+<button id="top" aria-label="Scroll to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
